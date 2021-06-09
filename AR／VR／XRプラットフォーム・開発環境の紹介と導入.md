@@ -19,10 +19,14 @@
 
 プラン毎に有償・無償のサービスとして展開されているもの、オープンソースとして公開されていて基本的に自由に体験できるものなど提供形態も様々。
 
-- Cluster VR https://cluster.mu/
-- STYLY https://styly.cc/ja/ iOS/Androidでは専用のアプリを利用する
-- Mozilla Hubs https://hubs.mozilla.com/
-- NEOS METAVERSE https://neos.com/
+- [Cluster VR](https://cluster.mu/)
+  - iOS/Androidでは専用のアプリを利用する
+- [STYLY](https://styly.cc/ja/)
+  - iOS/Androidでは専用のアプリを利用する
+- [Mozilla Hubs](https://hubs.mozilla.com/)
+  - Webベース
+  - オープンソース
+- [NEOS METAVERSE](https://neos.com/)
 
 などなど
 
@@ -30,19 +34,20 @@
 
 ### ゲームエンジン
 
-最近のものはかなり色々なユースケースで使える。機能も充実（特にAR
-さまざまな環境に向けたアプリケーションを作れる
-ネィティブアプリケーションなのでパフォーマンスも良い
-基本的には自分のコンピューターにインストールして使用する
-開発環境自体と、プロジェクトファイルのデータも巨大にならがち
-開発用のコンピューターにある程度のスペックが必要
+AR・VR関連などの機能が充実しており、最近のものは単にゲームだけでなく映像制作、インタラクティヴなアートプロジェクトなど、かなり色々なユースケースで使える。
 
-Unity
-https://unity.com/ja
-Unreal Engine
-https://www.unrealengine.com/ja/
-Godot Engine
-https://godotengine.org/
+各種OSに向けたアプリケーションを作ることができ、それぞれのネイティブアプリケーションをつくることになるなので、成果物のパフォーマンスも良くなりやすい。
+
+基本的には自分のコンピューターにインストールして使用するため、開発環境自体・プロジェクトファイルのデータが巨大にならがちである。
+また、開発用のコンピューターにある程度のスペックが必要になる。
+
+- [Unity](https://unity.com/ja)
+  - 基本無償
+  - アカデミックプランあり。プロジェクトの規模や販売形態で課金。
+- [Unreal Engine](https://www.unrealengine.com/ja/)
+  - 基本無償
+  - アカデミックプランあり。プロジェクトの規模や販売形態で課金。
+- [Godot Engine](https://godotengine.org/)
 
 
 
