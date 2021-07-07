@@ -15,9 +15,9 @@
   * [インタラクティブな映像コンテンツを作る](./インタラクティブな映像コンテンツを作る)
     * [サンプル：p5.js](./サンプル：p5.js)
   * [制作関連のトラブルシューティング](./制作関連のトラブルシューティング)
-    * Processing
+    * [Processing](./制作関連のトラブルシューティング#processing)
+    * [SuperCollider](制作関連のトラブルシューティング#SuperCollider)
     * p5.js
-    * SuperCollider
-    * openFrmaeworks
+    * openFrameworks
   * [参考作品・展示など](./参考作品・展示など)
   * [参考書籍・ウェブページなど](./参考書籍・ウェブページなど)
