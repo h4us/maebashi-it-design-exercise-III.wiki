@@ -4,7 +4,11 @@
 
 ## discord
 
-https://discord.gg/Sjw7yqQW
+~~https&#58;//discord.gg/Sjw7yqQW~~
+
+（招待リンクを無期限に設定していなかったので変更しました）
+
+https://discord.gg/9cHkxjcTHC
 
 質問などに使ってください。
 オンラインの特はなるべく早めにレスポンスします。
