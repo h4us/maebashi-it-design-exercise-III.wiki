@@ -9,7 +9,7 @@
 
 
 <details>
-<summary><h2>2021年度 (月曜6・7限)</h2><summary>
+<summary><h2>2021年度 (月曜6・7限)</h2></summary>
 
 ### discord
 
@@ -44,4 +44,4 @@ https://discord.gg/9cHkxjcTHC
     * openFrameworks
   * [参考作品・展示など](./参考作品・展示など)
   * [参考書籍・ウェブページなど](./参考書籍・ウェブページなど)
-  </details>
+</details>
