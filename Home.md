@@ -2,6 +2,14 @@
 
 ## 2022年度 (月曜6・7限)
 
+### 連絡先
+
+takanobu.inafact<span>@gmail.com</span>
+
+### discord
+
+準備中
+
 ### index
 
 * [スケジュール](./<2022年度>スケジュール)
