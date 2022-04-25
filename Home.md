@@ -8,7 +8,9 @@ takanobu.inafact<span>@gmail.com</span>
 
 ### discord
 
-準備中
+https://discord.gg/JXgTMUxcA2
+
+  > 去年の授業で使っていたサーバーをそのまま使って、チャンネルだけ新たに今年用のものを一旦プライベートでつくりました。アクセス権限を付与しますので、利用する場合は招待リンクから登録後、稲福にDMしてください。
 
 ### index
 
